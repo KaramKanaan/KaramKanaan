@@ -9,5 +9,7 @@ I'm an **engineer and AI researcher**. I enjoy turning research questions into c
 
 ## Find me online
 
-- **Research** · [ORCID](https://orcid.org/0009-0002-6670-3377) · [ResearchGate](https://www.researchgate.net/profile/Karam-Kanaan?ev=hdr_xprf)
-- **Coding and networking** · [Codewars](https://www.codewars.com/users/Karam%20Kanaan) · [LinkedIn](https://www.linkedin.com/in/karam-kanaan-ba1b20296/)
+[![ORCID](https://img.shields.io/badge/ORCID-598000?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-6670-3377)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-007D73?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Karam-Kanaan?ev=hdr_xprf)
+[![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)](https://www.codewars.com/users/Karam%20Kanaan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/karam-kanaan-ba1b20296/)
